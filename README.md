@@ -9,3 +9,4 @@ DJU AI·OSS 동아리 프로젝트로 진행한 오픈소스 취약점 분석 �
 | # | CVE | 대상 | 종류 | 심각도 | 폴더 |
 |---|---|---|---|---|---|
 | 1 | [CVE-2026-135150](https://www.cve.org/CVERecord?id=CVE-2026-135150) | Eclipse Ditto | 인증 우회 | Critical (9.1) | [바로가기](CVE-2026-135150-Eclipse-Ditto/) |
+| 2 | [CVE-2026-102999](https://www.cve.org/CVERecord?id=CVE-2026-102999) | pypdf | 자원 고갈 (DoS) | Medium | [바로가기](CVE-2026-102999-pypdf/) |
